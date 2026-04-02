@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página principal do currículo de Leandro Dias de Carvalho">
+  <title>Currículo Profissional | Leandro Dias de Carvalho</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS BEM puro -->
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="page">
+
+  <!-- ======================================================
+       NAVBAR
+  ====================================================== -->
+  <header class="navbar" role="banner">
+    <div class="navbar__inner">
+
+      <div class="navbar__brand">
+        Currículo<br>Profissional
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER (só mobile) -->
+      <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="navbar__hamburger-bar"></span>
+        <span class="navbar__hamburger-bar"></span>
+        <span class="navbar__hamburger-bar"></span>
+      </button>
+
+      <!-- NAV DESKTOP -->
+      <nav class="navbar__nav" aria-label="Navegação principal">
+        <ul class="navbar__list">
+          <li class="navbar__item">
+            <a class="navbar__link" href="#sobre">Sobre</a>
+          </li>
+          <li class="navbar__item">
+            <a class="navbar__link" href="#objetivo">Objetivo</a>
+          </li>
+          <li class="navbar__item">
+            <a class="navbar__link" href="#curriculos">Currículos</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- NAV MOBILE (dropdown) -->
+    <nav class="navbar__mobile" id="mobileMenu" aria-label="Menu mobile" aria-hidden="true">
+      <ul class="navbar__mobile-list">
+        <li class="navbar__mobile-item">
+          <a class="navbar__mobile-link" href="#sobre">Sobre</a>
+        </li>
+        <li class="navbar__mobile-item">
+          <a class="navbar__mobile-link" href="#objetivo">Objetivo</a>
+        </li>
+        <li class="navbar__mobile-item">
+          <a class="navbar__mobile-link" href="#curriculos">Currículos</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======================================================
+       MAIN
+  ====================================================== -->
+  <main class="page__main" role="main">
+    <article class="card" aria-label="Currículo de Leandro Dias de Carvalho">
+
+      <!-- CABEÇALHO DO CARTÃO -->
+      <header class="card__header">
+        <div class="card__avatar">
+          <img class="card__avatar-img" src="./assets/avatar.jpg" alt="Foto de Leandro Dias de Carvalho">
+        </div>
+
+        <div class="card__info">
+          <h1 class="card__name">Leandro Dias de Carvalho</h1>
+          <p class="card__role">
+            Estudante de Ciências da Computação | Desenvolvedor Full Stack / Analista de Dados em formação
+          </p>
+
+          <!-- Contatos linha 1 -->
+          <div class="contact-row">
+            <a class="contact-row__item" href="tel:+5535988754755">
+              <span class="contact-row__icon">📞</span>
+              (35) 9 8875-4755
+            </a>
+            <span class="contact-row__badge">WhatsApp</span>
+
+            <a class="contact-row__item" href="tel:+5535987027571">
+              <span class="contact-row__icon">📞</span>
+              (35) 9 8702-7571
+            </a>
+            <span class="contact-row__badge">Recado</span>
+
+            <a class="contact-row__item" href="mailto:leandrovinte100@gmail.com">
+              <span class="contact-row__icon">✉️</span>
+              leandrovinte100@gmail.com
+            </a>
+          </div>
+
+          <!-- Contatos linha 2 -->
+          <div class="contact-row">
+            <a class="contact-row__pill contact-row__pill--linkedin" href="https://linkedin.com/in/leandrodiascarvalho" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row__icon">🔗</span> LinkedIn
+            </a>
+            <a class="contact-row__pill contact-row__pill--github" href="https://github.com/leandrodiascarvalho" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row__icon">💻</span> GitHub
+            </a>
+          </div>
+
+          <!-- Contatos linha 3 -->
+          <div class="contact-row">
+            <span class="contact-row__pill contact-row__pill--location">
+              <span class="contact-row__icon">📍</span> Poços de Caldas, MG
+            </span>
+            <span class="contact-row__pill contact-row__pill--pcd">
+              PCD – CID G81
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <!-- ================================================
+           CORPO — DUAS COLUNAS
+      ================================================ -->
+      <div class="card__body">
+
+        <!-- COLUNA ESQUERDA -->
+        <aside class="card__sidebar" id="sobre" aria-label="Informações pessoais">
+
+          <section class="section">
+            <h2 class="section__title">Resumo Pessoal</h2>
+            <p class="section__text">
+              Sou um estudante de Ciências da Computação apaixonado por tecnologia,
+              inovação e desenvolvimento de soluções criativas. Com formação acadêmica
+              sólida e experiência prática em desenvolvimento full stack e análise de
+              dados, estou sempre em busca de novos desafios para aprimorar minhas
+              habilidades e contribuir para projetos significativos.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2 class="section__title">Formação Acadêmica</h2>
+            <ul class="edu-list">
+              <li class="edu-list__item">
+                Graduação em Ciências da Computação –
+                <span class="edu-list__institution">Uniamerica Descomplica</span>
+                – em andamento
+              </li>
+              <li class="edu-list__item">
+                Programador Full Stack Java –
+                <span class="edu-list__institution">Ebac</span>
+                – em andamento
+              </li>
+              <li class="edu-list__item">
+                Analista de Dados –
+                <span class="edu-list__institution">Ebac</span>
+                – em andamento
+              </li>
+              <li class="edu-list__item">
+                Técnico em Auxiliar Jurídico (2024) –
+                <span class="edu-list__institution">Colégio Pelicano</span>
+              </li>
+              <li class="edu-list__item">
+                Técnico em Auxiliar Administrativo (2018) –
+                <span class="edu-list__institution">ADEFIP</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="section section--chart">
+            <h2 class="section__title">Habilidades Técnicas</h2>
+            <ul class="skill-list">
+              <li class="skill-list__item">HTML5 e CSS3</li>
+              <li class="skill-list__item">JavaScript · TypeScript</li>
+              <li class="skill-list__item">Java · Spring Boot</li>
+              <li class="skill-list__item">Python</li>
+              <li class="skill-list__item">Scrum · Metodologia Ágil</li>
+              <li class="skill-list__item">SQL</li>
+              <li class="skill-list__item">Git · GitHub</li>
+              <li class="skill-list__item">Análise e Visualização de Dados</li>
+            </ul>
+            <canvas class="section__chart" id="miniSkillsChart" aria-label="Gráfico de habilidades técnicas">
+            </canvas>
+          </section>
+
+        </aside>
+
+        <!-- COLUNA DIREITA -->
+        <section class="card__content" aria-label="Objetivo e currículos">
+
+          <section class="section" id="objetivo">
+            <h2 class="section__title">Objetivo Profissional</h2>
+            <p class="section__text">
+              Estágio em Desenvolvimento de Software / Programador Júnior Front-end
+              ou Full Stack. Desejo atuar em um time de tecnologia, contribuindo com
+              desenvolvimento de interfaces e funcionalidades, aprendendo boas práticas
+              de programação e apoiando na manutenção e evolução de sistemas.
+            </p>
+          </section>
+
+          <section class="section" id="curriculos">
+            <h2 class="section__title">Visualizar Currículos</h2>
+            <p class="section__hint">
+              Escolha em qual idioma deseja visualizar o currículo completo e gerar o PDF.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn--pt" href="curriculo-pt.html" role="button">
+                📄 Currículo em Português
+              </a>
+              <a class="btn btn--en" href="resume-en.html" role="button">
+                🌐 Resume in English
+              </a>
+            </div>
+          </section>
+
+        </section>
+      </div>
+      <!-- fim card__body -->
+
+    </article>
+  </main>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer" role="contentinfo">
+    <p class="footer__text">
+      &copy; 2026 Leandro Dias de Carvalho — Desenvolvedor Front-end / Full Stack em formação.
+    </p>
+  </footer>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- JS próprio -->
+  <script src="./js/main.js"></script>
+
+</body>
+
+</html>
